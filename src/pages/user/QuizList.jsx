@@ -197,7 +197,7 @@ export default function QuizList() {
                   : 'bg-white border border-gray-200 text-gray-500 hover:bg-gray-50'
               }`}
             >
-              {i + 1}}
+              {i + 1}
             </button>
           ))}
         </div>
